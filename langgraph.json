@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "chatbot": "./AI_Inventory_Assistant_app.py:app"
+  },
+  "env": ".env"
+}
